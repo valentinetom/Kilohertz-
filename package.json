@@ -1,0 +1,9 @@
+{
+  "name": "kilohertz-audio-website",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Modern Vercel-ready website for Kilohertz Audio Limited",
+  "dependencies": {
+    "nodemailer": "^6.9.13"
+  }
+}
