@@ -1,35 +1,30 @@
 # Kilohertz Audio Limited Website
 
-Modern, premium-looking multi-page website prepared for deployment on Vercel.
+Modern multi-page website for Kilohertz Audio Limited.
 
-## Included
-- Responsive static website
-- Gallery page
-- FAQ page with accordion interactions
-- Vercel serverless contact form API
-- Nodemailer email delivery
-- Direct WhatsApp contact links
+## What is included
+- Homepage, About, Mission & Vision, Services, Gallery, FAQs, Contact
+- Updated WhatsApp-green premium styling
+- Gallery images included locally in `/assets`
+- Vercel-ready contact backend in `/api/contact`
+- WhatsApp fallback if email sending fails
 
-## Deploy to Vercel
-1. Upload this project to GitHub.
-2. Import the repository into Vercel.
-3. Add these Environment Variables in Vercel:
-   - `SMTP_HOST`
-   - `SMTP_PORT`
-   - `SMTP_SECURE`
-   - `SMTP_USER`
-   - `SMTP_PASS`
-   - `FROM_EMAIL`
-   - `CONTACT_RECEIVER`
-4. Deploy.
+## Recommended deployment setup
+### Easiest option: Resend
+Add these environment variables in Vercel:
+- `RESEND_API_KEY`
+- `FROM_EMAIL`
+- `CONTACT_RECEIVER`
 
-## Contact form backend
-The website sends contact form submissions to:
+### Alternative option: SMTP
+Add these instead:
+- `SMTP_HOST`
+- `SMTP_PORT`
+- `SMTP_SECURE`
+- `SMTP_USER`
+- `SMTP_PASS`
+- `FROM_EMAIL`
+- `CONTACT_RECEIVER`
 
-`/api/contact`
-
-That API route uses Nodemailer to forward enquiries to your configured inbox.
-
-## Notes
-- WhatsApp links are already wired into the site.
-- For Gmail SMTP, use an App Password instead of your normal password.
+## Important note about images
+All image paths are absolute (`/assets/...`) so they should load properly after deployment as long as the project root is uploaded correctly.
